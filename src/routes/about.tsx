@@ -45,7 +45,7 @@ function About() {
             <div className="text-xs uppercase tracking-[0.3em] text-primary mb-4">Company Introduction</div>
             <h2 className="text-4xl font-bold mb-6">A trading partner engineered for international scale</h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Founded in 2007, GREENTECH IMPORT AND EXPORT COMPANY LIMITED has grown from a regional component
+              GREENTECH IMPORT AND EXPORT COMPANY LIMITED has grown from a regional component
               trader into a globally connected technology enterprise — operating multilingual trade desks,
               bonded warehousing and verified OEM partnerships across continents.
             </p>
