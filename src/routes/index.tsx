@@ -136,20 +136,25 @@ function BrandIntro() {
             <div className="lg:col-span-5">
               <div className="text-xs uppercase tracking-[0.3em] text-primary mb-4">The Company</div>
               <h2 className="text-4xl lg:text-5xl font-bold leading-tight">
-                A trusted bridge between <span className="text-gradient">global tech makers</span> and the world.
+                <span className="text-gradient">Global technology trade</span> and Marketing Ads
               </h2>
             </div>
             <div className="lg:col-span-7 space-y-6">
-              <p className="text-lg text-muted-foreground leading-relaxed">
-                GREENTECH IMPORT AND EXPORT COMPANY LIMITED is an international technology trading enterprise
-                specializing in the cross-border distribution of high-performance computer components, industrial
-                computing platforms, networking infrastructure and emerging AI hardware.
-              </p>
-              <p className="text-muted-foreground leading-relaxed">
-                With a multilingual team operating from strategic hubs and a verified network of OEM partners,
-                we provide end-to-end procurement, quality inspection, compliance and global logistics — built
-                on transparency and engineered reliability.
-              </p>
+              <div>
+                <h3 className="mb-2 text-xl font-semibold">Technology Import &amp; Export</h3>
+                <p className="text-muted-foreground leading-relaxed">
+                  GREENTECH IMPORT AND EXPORT COMPANY LIMITED supplies computer components, industrial
+                  computing systems, networking equipment and AI hardware. We support international buyers
+                  with procurement, quality inspection, trade compliance and logistics.
+                </p>
+              </div>
+              <div>
+                <h3 className="mb-2 text-xl font-semibold">Marketing Ads</h3>
+                <p className="text-muted-foreground leading-relaxed">
+                  We help businesses promote their products and services and reach relevant audiences through
+                  paid digital advertising.
+                </p>
+              </div>
             </div>
           </div>
         </Reveal>

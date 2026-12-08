@@ -8,7 +8,7 @@ export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
       { title: "About — GREENTECH IMPORT AND EXPORT COMPANY LIMITED" },
-      { name: "description", content: "Learn about GREENTECH IMPORT AND EXPORT COMPANY LIMITED — an international technology trading enterprise with 18+ years of global experience." },
+      { name: "description", content: "Learn about GREENTECH IMPORT AND EXPORT COMPANY LIMITED and its international technology trade and Marketing Ads services." },
     ],
   }),
 });
@@ -23,12 +23,13 @@ function About() {
           <Reveal>
             <div className="text-xs uppercase tracking-[0.3em] text-primary mb-4">About the Company</div>
             <h1 className="text-5xl lg:text-7xl font-bold leading-[1.05] max-w-4xl">
-              Building <span className="text-gradient">global technology trade</span> with engineered trust.
+              <span className="text-gradient">Global technology trade</span> and digital advertising
             </h1>
             <p className="mt-8 text-lg text-muted-foreground max-w-3xl leading-relaxed">
               GREENTECH IMPORT AND EXPORT COMPANY LIMITED is an international technology trading enterprise with deep
               expertise across computer components, industrial systems, networking and AI hardware — supplying
-              enterprises in 120+ countries.
+              enterprises in 120+ countries. We also provide Marketing Ads services to help businesses reach customers
+              through paid digital campaigns.
             </p>
           </Reveal>
         </div>
@@ -79,7 +80,7 @@ function About() {
       <section className="py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <Reveal className="max-w-2xl mb-12">
-            <div className="text-xs uppercase tracking-[0.3em] text-primary mb-4">International Capabilities</div>
+            <div className="text-xs uppercase tracking-[0.3em] text-primary mb-4">Company Capabilities</div>
             <h2 className="text-4xl font-bold">What we do, end-to-end</h2>
           </Reveal>
           <div className="grid md:grid-cols-2 gap-4">
@@ -92,6 +93,7 @@ function About() {
               "Multi-currency invoicing and structured trade finance",
               "Bonded warehousing across four global hubs",
               "Multilingual technical pre-sales and after-sales support",
+              "Marketing Ads for product and service promotion through paid digital campaigns",
             ].map((t, i) => (
               <Reveal key={i} delay={i * 0.04}>
                 <div className="p-5 rounded-2xl glass flex gap-4 items-start">

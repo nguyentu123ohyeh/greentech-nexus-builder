@@ -10,7 +10,7 @@ export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
       { title: "Contact — GREENTECH IMPORT AND EXPORT COMPANY LIMITED" },
-      { name: "description", content: "Get in touch with GREENTECH IMPORT AND EXPORT COMPANY LIMITED. Request quotes, discuss partnerships, or learn more about our global trading services." },
+      { name: "description", content: "Contact GREENTECH IMPORT AND EXPORT COMPANY LIMITED about technology sourcing, international trade or Marketing Ads services." },
     ],
   }),
 });
@@ -31,6 +31,9 @@ function Contact() {
             </h1>
             <p className="mt-8 text-lg text-muted-foreground max-w-2xl mx-auto">
               Reach out to GREENTECH IMPORT AND EXPORT COMPANY LIMITED — our team replies within 24 business hours.
+            </p>
+            <p className="mt-3 text-muted-foreground">
+              Contact us about technology sourcing, international trade or Marketing Ads.
             </p>
           </Reveal>
         </div>

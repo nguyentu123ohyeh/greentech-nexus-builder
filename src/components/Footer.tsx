@@ -17,8 +17,8 @@ export default function Footer() {
             </div>
           </div>
           <p className="text-sm text-muted-foreground max-w-sm">
-            GREENTECH IMPORT AND EXPORT COMPANY LIMITED powers global technology trade with verified components,
-            enterprise reliability and worldwide logistics coverage.
+            GREENTECH IMPORT AND EXPORT COMPANY LIMITED provides international technology sourcing and logistics
+            alongside Marketing Ads services for businesses.
           </p>
           <div className="flex gap-3">
             {[Linkedin, Twitter, Facebook].map((I, i) => (
@@ -49,6 +49,7 @@ export default function Footer() {
             <li>International Logistics</li>
             <li>Quality Inspection</li>
             <li>Trade Compliance</li>
+            <li>Marketing Ads</li>
           </ul>
         </div>
 
